@@ -1,0 +1,33 @@
+import 'package:flutter/material.dart';
+import 'package:taskflow/core/theme/app_colors.dart';
+import 'package:taskflow/core/theme/app_icons.dart';
+import 'package:taskflow/core/theme/text_styles.dart';
+import 'package:taskflow/features/home/widgets/home_header.dart';
+
+class HomeView extends StatefulWidget {
+  const HomeView({super.key});
+
+  @override
+  State<HomeView> createState() => _HomeViewState();
+}
+
+class _HomeViewState extends State<HomeView> {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: Container(
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+            colors: AppColors.homeBackgroundGradient
+          )
+        ),
+        child: Padding(
+          padding: const EdgeInsets.only(top: 60, left: 16, right: 16),
+          child: HomeHeader(),
+        ),
+      ),
+    );
+  }
+}

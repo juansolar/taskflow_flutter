@@ -8,9 +8,13 @@ class AppColors {
   static const Color success = Color(0xFF10B981);
   static const Color warning = Color(0xFFF59E0B);
   static const Color error = Color(0xFFEF4444);
-  static const Color background = Color(0xFFF8FAFC);
   static const Color surface = Color(0xFFFFFFFF);
   static const Color onSurface = Color(0xFF1F2937);
   static const Color secondaryText = Color(0xFF6B7280);
+  static const Color background = Color(0xFFF8FAFC);
+
+  static const List<Color> homeBackgroundGradient = [
+    Color(0xFFF8E5D8), Color(0xFFEDE2F7), Color(0xFFF5F5F7), Color(0xFFE5DFF8)
+  ];
 
 }

@@ -4,6 +4,7 @@ class AppIcons {
 
   static const Icon home = Icon(Icons.home_rounded);
   static const Icon tasks = Icon(Icons.task_alt_rounded);
+  static const Icon task = Icon(Icons.task, color: Colors.white, size: 20,);
   static const Icon statistics = Icon(Icons.bar_chart_rounded);
   static const Icon settings = Icon(Icons.settings_rounded);
   static const Icon create = Icon(Icons.add_rounded);

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:taskflow/core/theme/app_colors.dart';
-import 'package:taskflow/core/theme/app_icons.dart';
 import 'package:taskflow/core/theme/text_styles.dart';
 import 'package:taskflow/features/home/widgets/home_header.dart';
+import 'package:taskflow/features/home/widgets/home_progress.dart';
 
 class HomeView extends StatefulWidget {
   const HomeView({super.key});
@@ -25,7 +25,15 @@ class _HomeViewState extends State<HomeView> {
         ),
         child: Padding(
           padding: const EdgeInsets.only(top: 60, left: 16, right: 16),
-          child: HomeHeader(),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              HomeHeader(),
+              Text("Let's Make \nToday Productive", style: TextStyles.primaryTitle,textAlign: TextAlign.start),
+              HomeProgress()
+            ],
+          ),
         ),
       ),
     );

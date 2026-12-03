@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:taskflow/features/splash/views/home_view.dart';
+import 'package:taskflow/features/home/views/home_view.dart';
 import 'package:taskflow/features/splash/views/splash_view.dart';
 
 void main() {

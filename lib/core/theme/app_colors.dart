@@ -18,8 +18,9 @@ class AppColors {
   ];
 
   //home progress 
-  static const Color backgroundProgress= Color(0xFF212529);
-  static const Color fontProgress = Colors.white;
-  static const Color backgroundTask = Color(0xFF343a40);
+  static const Color backgroundHomeProgress= Color(0xFF212529);
+  static const Color fontHomeProgress = Colors.white;
+  static const Color backgroundHomeTask = Color(0xFF343a40);
+  static const Color fontHomeFilter = Color(0xFF1F2937);
 
 }

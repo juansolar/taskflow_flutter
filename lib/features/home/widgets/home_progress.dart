@@ -1,5 +1,3 @@
-import 'dart:math';
-
 import 'package:flutter/material.dart';
 import 'package:taskflow/core/theme/app_colors.dart';
 import 'package:taskflow/core/theme/app_icons.dart';
@@ -19,7 +17,7 @@ class _HomeProgressState extends State<HomeProgress> {
     return Container(
       width: double.infinity,
       decoration: BoxDecoration(
-        color: AppColors.backgroundProgress,
+        color: AppColors.backgroundHomeProgress,
         borderRadius: BorderRadius.circular(20),
       ),
       child: Padding(
@@ -59,7 +57,7 @@ class _HomeProgressState extends State<HomeProgress> {
         Container(
           decoration: BoxDecoration(
             shape: BoxShape.circle,
-            color: AppColors.backgroundTask
+            color: AppColors.backgroundHomeTask
           ),
           child: Padding(
             padding: const EdgeInsets.all(8.0),
@@ -72,8 +70,8 @@ class _HomeProgressState extends State<HomeProgress> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(amount, style: TextStyle(color: AppColors.fontProgress, fontSize: 12, fontWeight: FontWeight.w400),), 
-              Text(description, style: TextStyle(color: AppColors.fontProgress, fontSize: 8, fontWeight: FontWeight.w200),)
+              Text(amount, style: TextStyle(color: AppColors.fontHomeProgress, fontSize: 12, fontWeight: FontWeight.w400),), 
+              Text(description, style: TextStyle(color: AppColors.fontHomeProgress, fontSize: 8, fontWeight: FontWeight.w200),)
             ]
           ),
         ),

@@ -13,7 +13,7 @@ class TextStyles {
   static const TextStyle button = TextStyle(fontSize: 14, fontWeight: FontWeight(600));
 
   //home progress 
-  static const TextStyle sectionTitleProgress = TextStyle(fontSize: 20, fontWeight: FontWeight(600), color: AppColors.fontProgress);
+  static const TextStyle sectionTitleProgress = TextStyle(fontSize: 20, fontWeight: FontWeight(600), color: AppColors.fontHomeProgress);
 
 
 }

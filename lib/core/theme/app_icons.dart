@@ -20,5 +20,6 @@ class AppIcons {
   static const Icon help = Icon(Icons.help_outline_rounded  );
   static const Icon close = Icon(Icons.close_rounded);
   static const Icon back = Icon(Icons.arrow_back_rounded);
-
+  static const Icon review = Icon(Icons.north_east);
+  static const Icon clockIcon = Icon(Icons.access_time);
 }

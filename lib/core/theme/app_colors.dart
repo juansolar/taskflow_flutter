@@ -11,10 +11,10 @@ class AppColors {
   static const Color surface = Color(0xFFFFFFFF);
   static const Color onSurface = Color(0xFF1F2937);
   static const Color secondaryText = Color(0xFF6B7280);
-  static const Color background = Color(0xFFF8FAFC);
+  static const Color background = Colors.white;
 
   static const List<Color> homeBackgroundGradient = [
-    Color(0xFFF8E5D8), Color(0xFFEDE2F7), Color(0xFFF5F5F7), Color(0xFFE5DFF8)
+    Color(0xFFF8E5D8), Color(0xFFEDE2F7), Color(0xFFF5F5F7), Color(0xFFF8E5D8)
   ];
 
   //home progress 
@@ -22,5 +22,6 @@ class AppColors {
   static const Color fontHomeProgress = Colors.white;
   static const Color backgroundHomeTask = Color(0xFF343a40);
   static const Color fontHomeFilter = Color(0xFF1F2937);
+  static const Color backgroundCircles = Color(0xFFe9ecef);
 
 }

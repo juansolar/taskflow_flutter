@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:taskflow/core/theme/app_colors.dart';
 import 'package:taskflow/features/home/views/home_view.dart';
+import 'package:taskflow/features/tasks/views/tasks_view.dart';
 import 'package:taskflow/shared/widgets/app_bottom_navigation_bar.dart';
 
 class AppTaskflow extends StatefulWidget {
@@ -24,7 +25,8 @@ class _AppTaskflowState extends State<AppTaskflow> {
         ),
         child: Column(
           children: [
-            HomeView(),
+            //HomeView(),
+            TasksView()
             //AppBottomNavigationBar()
           ],
         ),

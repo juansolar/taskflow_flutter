@@ -13,16 +13,16 @@ class _AppBottomNavigationBarState extends State<AppBottomNavigationBar> {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.only(top: 40, right: 8, left: 8, bottom: 8), //Temporal
+      padding: const EdgeInsets.only(), //Temporal
       child: Container(
         width: double.infinity,
         height: 96,
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(50),
-          color: AppColors.warning // temporal
+          color: AppColors.background // temporal
         ),
         child: Padding(
-          padding: const EdgeInsets.only(left: 12, right: 12, top: 12, bottom: 12),
+          padding: const EdgeInsets.only(left: 16, right: 16, top: 12, bottom: 12),
           child: Row(
             children: [
               Expanded(child: OptionBar(iconOption: AppIcons.homeBar, descriptionOption: 'Home', current: true,)),

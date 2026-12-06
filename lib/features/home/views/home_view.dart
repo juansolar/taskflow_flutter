@@ -16,15 +16,7 @@ class HomeView extends StatefulWidget {
 class _HomeViewState extends State<HomeView> {
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      body: Container(
-        decoration: BoxDecoration(
-          gradient: LinearGradient(
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-            colors: AppColors.homeBackgroundGradient
-          )
-        ),
+    return Container(
         child: Padding(
           padding: const EdgeInsets.only(top: 60, left: 16, right: 16),
           child: Column(
@@ -39,7 +31,6 @@ class _HomeViewState extends State<HomeView> {
             ],
           ),
         ),
-      ),
     );
   }
 }

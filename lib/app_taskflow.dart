@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:taskflow/core/theme/app_colors.dart';
+import 'package:taskflow/features/home/views/home_view.dart';
 import 'package:taskflow/shared/widgets/app_bottom_navigation_bar.dart';
 
 class AppTaskflow extends StatefulWidget {
@@ -12,10 +14,20 @@ class _AppTaskflowState extends State<AppTaskflow> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Column(
-        children: [
-          AppBottomNavigationBar()
-        ],
+      body: Container(
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+            colors: AppColors.homeBackgroundGradient,
+          ),
+        ),
+        child: Column(
+          children: [
+            HomeView(),
+            //AppBottomNavigationBar()
+          ],
+        ),
       ),
     );
   }

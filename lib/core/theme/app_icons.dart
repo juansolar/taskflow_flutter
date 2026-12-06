@@ -2,11 +2,11 @@ import 'package:flutter/material.dart';
 
 class AppIcons {
 
-  static const Icon home = Icon(Icons.home_rounded);
-  static const Icon tasks = Icon(Icons.task_alt_rounded);
+  static const Icon homeBar = Icon(Icons.home_rounded);
+  static const Icon taskBar = Icon(Icons.task);
   static const Icon task = Icon(Icons.task, color: Colors.white, size: 20,);
-  static const Icon statistics = Icon(Icons.bar_chart_rounded);
-  static const Icon settings = Icon(Icons.settings_rounded);
+  static const Icon statisticsBar = Icon(Icons.bar_chart_rounded);
+  static const Icon settingsBar = Icon(Icons.settings_rounded);
   static const Icon create = Icon(Icons.add_rounded);
   static const Icon search = Icon(Icons.search_rounded);
   static const Icon edit = Icon(Icons.edit_rounded);

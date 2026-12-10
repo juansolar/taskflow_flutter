@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:taskflow/core/theme/text_styles.dart';
+import 'package:taskflow/features/tasks/views/tasks_weeklyDateSelector.dart';
 import 'package:taskflow/features/tasks/widgets/tasks_header.dart';
 
 class TasksView extends StatefulWidget {
@@ -10,13 +11,17 @@ class TasksView extends StatefulWidget {
 }
 
 class _TasksViewState extends State<TasksView> {
+
+  DateTime selectedDate = DateTime.now();
+
   @override
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsets.only(top: 60, right: 16, left: 16),
       child: Column(
         children: [
-          TasksHeader()
+          TasksHeader(),
+          TasksWeeklyDateSelector(selectedDate: selectedDate, onDateSelected: (DateTime value) {  },)
         ],
       ),
     );

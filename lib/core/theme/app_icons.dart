@@ -12,7 +12,7 @@ class AppIcons {
   static const Icon edit = Icon(Icons.edit_rounded);
   static const Icon delete = Icon(Icons.delete_outline_rounded);
   static const Icon completed = Icon(Icons.check_circle_rounded);
-  static const Icon pending = Icon(Icons.radio_button_unchecked);
+  static const Icon pending = Icon(Icons.radio_button_unchecked, size: 30,);
   static const Icon calendar = Icon(Icons.calendar_month_rounded);
   static const Icon notifications = Icon(Icons.notifications_none_rounded);
   static const Icon priority = Icon(Icons.flag_rounded);

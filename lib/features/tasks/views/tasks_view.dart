@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:taskflow/core/theme/text_styles.dart';
 import 'package:taskflow/features/tasks/views/tasks_weeklyDateSelector.dart';
 import 'package:taskflow/features/tasks/widgets/tasks_header.dart';
+import 'package:taskflow/features/tasks/widgets/tasks_list.dart';
 
 class TasksView extends StatefulWidget {
   const TasksView({super.key});
@@ -21,7 +22,8 @@ class _TasksViewState extends State<TasksView> {
       child: Column(
         children: [
           TasksHeader(),
-          TasksWeeklyDateSelector(selectedDate: selectedDate, onDateSelected: (DateTime value) {  },)
+          TasksWeeklyDateSelector(selectedDate: selectedDate, onDateSelected: (DateTime value) {  },),
+          TasksList()
         ],
       ),
     );

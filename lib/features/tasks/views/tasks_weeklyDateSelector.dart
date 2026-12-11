@@ -1,3 +1,4 @@
+import 'dart:ffi';
 
 import 'package:flutter/material.dart';
 import 'package:taskflow/core/theme/app_colors.dart';
@@ -23,27 +24,27 @@ class TasksWeeklyDateSelector extends StatelessWidget {
       return startDate.add(Duration(days: index));
     });
 
-    final List<String> daysOfWeeks = ['S','M','T','W','T','F','S'];
+    final List<String> daysOfWeeks = ['S', 'M', 'T', 'W', 'T', 'F', 'S'];
 
     return Padding(
       padding: const EdgeInsets.only(top: 20),
       child: Row(
         children: List.generate(7, (index) {
           final date = weekDates[index];
-      
-          final isSelectedDay = DateUtils.isSameDay(
-            date,
-            selectedDate,
-          );
-      
+
+          final isSelectedDay = DateUtils.isSameDay(date, selectedDate);
+
           return Expanded(
             child: GestureDetector(
               onTap: () => onDateSelected(date),
               child: Column(
                 children: [
-                  Text(daysOfWeeks[index], style: TextStyles.bodyText.copyWith(
-                    fontWeight: FontWeight.bold
-                  ),),
+                  Text(
+                    daysOfWeeks[index],
+                    style: TextStyles.bodyText.copyWith(
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
                   Padding(
                     padding: const EdgeInsets.only(top: 8),
                     child: Container(
@@ -56,12 +57,16 @@ class TasksWeeklyDateSelector extends StatelessWidget {
                             ? AppColors.primary
                             : Colors.transparent,
                       ),
-                      child: Text(
-                        '${date.day}',
-                        style: TextStyles.bodyText.copyWith(
-                          color: isSelectedDay
-                              ? AppColors.fontHomeProgress
-                              : AppColors.primary,
+                      child: TextButton(
+                        style: TextButton.styleFrom( padding: EdgeInsets.zero),
+                        onPressed: () {print(date.day);},
+                        child: Text(
+                          '${date.day}',
+                          style: TextStyles.bodyText.copyWith(
+                            color: isSelectedDay
+                                ? AppColors.fontHomeProgress
+                                : AppColors.primary,
+                          ),
                         ),
                       ),
                     ),

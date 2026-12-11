@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:taskflow/core/theme/app_colors.dart';
+import 'package:taskflow/core/theme/app_styles.dart';
 import 'package:taskflow/core/theme/text_styles.dart';
 import 'package:taskflow/features/tasks/views/tasks_weeklyDateSelector.dart';
 import 'package:taskflow/features/tasks/widgets/tasks_header.dart';
@@ -12,18 +14,32 @@ class TasksView extends StatefulWidget {
 }
 
 class _TasksViewState extends State<TasksView> {
-
   DateTime selectedDate = DateTime.now();
 
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.only(top: 60, right: 16, left: 16),
+      padding: const EdgeInsets.only(),
       child: Column(
         children: [
-          TasksHeader(),
-          TasksWeeklyDateSelector(selectedDate: selectedDate, onDateSelected: (DateTime value) {  },),
-          TasksList()
+          Container(
+            decoration: BoxDecoration(
+              color: AppColors.background
+            ),
+            child: Padding(
+              padding: AppStyles.viewPadding,
+              child: Column(
+                children: [
+                  TasksHeader(),
+                  TasksWeeklyDateSelector(
+                    selectedDate: selectedDate,
+                    onDateSelected: (DateTime value) {},
+                  ),
+                ],
+              ),
+            ),
+          ),
+          TasksList(),
         ],
       ),
     );

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:taskflow/core/theme/app_colors.dart';
 import 'package:taskflow/core/theme/app_icons.dart';
 import 'package:taskflow/core/theme/text_styles.dart';
 
@@ -53,13 +54,17 @@ class FilterTasks extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return DropdownButton<String>(
-      value: _selectedFilter,
-      //hint: const Text("Filter"),
-      items: _filters.map((option) {
-        return DropdownMenuItem<String>(value: option, child: Text(option));
-      }).toList(),
-      onChanged: (value) {},
+    return Container(
+      decoration: BoxDecoration(
+
+      ),
+      child: DropdownButton<String>(
+        value: _selectedFilter,
+        items: _filters.map((option) {
+          return DropdownMenuItem<String>(value: option, child: Text(option));
+        }).toList(),
+        onChanged: (value) {},
+      ),
     );
   }
 }

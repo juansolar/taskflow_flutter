@@ -44,17 +44,19 @@ class TasksList extends StatelessWidget {
       width: double.infinity,
       //height: double.infinity,
       decoration: BoxDecoration(
-        color: Colors.amber
       ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Padding(
-            padding: const EdgeInsets.all(8.0),
-            child: Text(group2.status, style: TextStyles.sectionTitle.copyWith(color: AppColors.primary)),
-          ),
-          TasksGroup(group: group2),
-        ],
+      child: Padding(
+        padding: const EdgeInsets.only(left: 16, right: 16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Padding(
+              padding: const EdgeInsets.all(8.0),
+              child: Text(group2.status, style: TextStyles.sectionTitle.copyWith(color: AppColors.primary)),
+            ),
+            TasksGroup(group: group2),
+          ],
+        ),
       ),
     );
   }

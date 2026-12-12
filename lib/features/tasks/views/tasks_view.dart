@@ -27,7 +27,7 @@ class _TasksViewState extends State<TasksView> {
               color: AppColors.background
             ),
             child: Padding(
-              padding: AppStyles.viewPadding,
+              padding: AppStyles.headerPadding,
               child: Column(
                 children: [
                   TasksHeader(),

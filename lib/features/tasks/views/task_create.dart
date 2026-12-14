@@ -23,12 +23,13 @@ class _TaskCreateState extends State<TaskCreate> {
           width: double.infinity,
           height: 120,
           alignment: Alignment.center,
-          decoration: BoxDecoration(
-            color: AppColors.primary
-          ),
+          decoration: BoxDecoration(color: AppColors.primary),
           child: Padding(
             padding: const EdgeInsets.only(top: 60),
-            child: Text("Add New Task", style: TextStyles.primaryTitle.copyWith(color: Colors.white)),
+            child: Text(
+              "Add New Task",
+              style: TextStyles.primaryTitle.copyWith(color: Colors.white),
+            ),
           ),
         ),
         Form(
@@ -42,13 +43,12 @@ class _TaskCreateState extends State<TaskCreate> {
                 TextFormField(
                   style: TextStyles.bodyText,
                   decoration: InputDecoration(
-                    
                     border: OutlineInputBorder(
                       borderRadius: BorderRadius.circular(12),
                     ),
                     filled: true,
                     fillColor: AppColors.background,
-                    hint: Text("Task Title")
+                    hint: Text("Task Title"),
                   ),
                   autovalidateMode: AutovalidateMode.onUnfocus,
                   validator: (value) {
@@ -58,7 +58,42 @@ class _TaskCreateState extends State<TaskCreate> {
                   },
                 ),
                 TaskScheduleField(),
-                TextField(),
+                Text("Description", style: TextStyles.sectionTitle),
+                TextFormField(
+                  maxLines: 5,
+                  maxLength: 50,
+                  decoration: InputDecoration(
+                    border: OutlineInputBorder(
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    filled: true,
+                    fillColor: AppColors.background,
+                    hint: Text("Description"),
+                  ),
+                  autovalidateMode: AutovalidateMode.onUnfocus,
+                  validator: (value) {
+                    return (value == null || value.isEmpty)
+                        ? 'please enter some text'
+                        : null;
+                  },
+                ),
+                SizedBox(height: 16,),
+                ElevatedButton(
+                  onPressed: () {},
+                  style: ElevatedButton.styleFrom(
+                    minimumSize: const Size(double.infinity,50),
+                    backgroundColor: AppColors.primary,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadiusGeometry.circular(20)
+                    )
+                  ),
+                  child: Text(
+                    "Save",
+                    style: TextStyles.sectionTitle.copyWith(
+                      color: Colors.white,
+                    ),
+                  ),
+                ),
               ],
             ),
           ),
@@ -67,4 +102,3 @@ class _TaskCreateState extends State<TaskCreate> {
     );
   }
 }
-

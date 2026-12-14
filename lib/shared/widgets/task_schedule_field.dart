@@ -80,12 +80,11 @@ class _TaskScheduleFieldState extends State<TaskScheduleField> {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.only(top: 16),
+      padding: const EdgeInsets.only(top: 16, bottom: 16),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text('Date', style: TextStyles.sectionTitle),
-          SizedBox(height: 8),
           TextFormField(
             style: TextStyles.bodyText,
             controller: _dateController,
@@ -103,7 +102,6 @@ class _TaskScheduleFieldState extends State<TaskScheduleField> {
           ),
           SizedBox(height: 16,),
           Text('Time', style: TextStyles.sectionTitle),
-          SizedBox(height: 8),
           TextFormField(
             style: TextStyles.bodyText,
             controller: _timeController,

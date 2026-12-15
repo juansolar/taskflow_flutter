@@ -3,7 +3,7 @@ import 'package:taskflow/core/theme/app_colors.dart';
 import 'package:taskflow/core/theme/text_styles.dart';
 import 'package:taskflow/features/home/widgets/home_header.dart';
 import 'package:taskflow/features/home/widgets/home_priority_section.dart';
-import 'package:taskflow/features/home/widgets/home_progress.dart';
+import 'package:taskflow/shared/widgets/task_progress.dart';
 import 'package:taskflow/features/home/widgets/home_task_filters.dart';
 
 class HomeView extends StatefulWidget {
@@ -25,7 +25,7 @@ class _HomeViewState extends State<HomeView> {
             children: [
               HomeHeader(),
               Text("Let's Make \nToday Productive", style: TextStyles.primaryTitle,textAlign: TextAlign.start),
-              HomeProgress(),
+              TaskProgress(),
               HomeTaskFilters(),
               HomePrioritySection()
             ],

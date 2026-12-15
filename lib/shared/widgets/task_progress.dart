@@ -4,14 +4,14 @@ import 'package:taskflow/core/theme/app_icons.dart';
 import 'package:taskflow/core/theme/text_styles.dart';
 import 'package:taskflow/features/home/widgets/home_visual_progress.dart';
 
-class HomeProgress extends StatefulWidget {
-  const HomeProgress({super.key});
+class TaskProgress extends StatefulWidget {
+  const TaskProgress({super.key});
 
   @override
-  State<HomeProgress> createState() => _HomeProgressState();
+  State<TaskProgress> createState() => _TaskProgressState();
 }
 
-class _HomeProgressState extends State<HomeProgress> {
+class _TaskProgressState extends State<TaskProgress> {
   @override
   Widget build(BuildContext context) {
     return Container(
@@ -27,7 +27,7 @@ class _HomeProgressState extends State<HomeProgress> {
           children: [
             Padding(
               padding: const EdgeInsets.all(8.0),
-              child: Text("Today's Progress", style: TextStyles.sectionTitleProgress,),
+              child: Text("Current Progress", style: TextStyles.sectionTitleProgress,),
             ),
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,

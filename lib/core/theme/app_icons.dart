@@ -22,4 +22,6 @@ class AppIcons {
   static const Icon back = Icon(Icons.arrow_back_rounded);
   static const Icon review = Icon(Icons.north_east);
   static const Icon clockIcon = Icon(Icons.access_time);
+  static const IconData themeIcon = Icons.dark_mode;
+  static const IconData alerts = Icons.notifications_none_outlined;
 }

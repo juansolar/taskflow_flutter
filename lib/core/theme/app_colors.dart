@@ -13,6 +13,10 @@ class AppColors {
   static const Color secondaryText = Color(0xFF6B7280);
   static const Color background = Colors.white;
 
+  static const Color completed = Colors.green;
+  static const Color pending = Colors.yellow;
+  static const Color expired = Colors.red;
+
   static const List<Color> homeBackgroundGradient = [
     Color(0xFFF8E5D8), Color(0xFFEDE2F7), Color(0xFFF5F5F7), Color(0xFFF8E5D8)
   ];

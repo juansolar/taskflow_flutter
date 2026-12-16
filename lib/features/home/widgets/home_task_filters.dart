@@ -34,8 +34,8 @@ class HomeTaskFilters extends StatelessWidget {
 
 class TaskStatus extends StatelessWidget {
 
-  final String? _amount;
-  final String? _description;
+  final String _amount;
+  final String _description;
   
   const TaskStatus({super.key, required this._amount, required this._description});
 
@@ -70,12 +70,12 @@ class TaskStatus extends StatelessWidget {
                 ),
                 child: Padding(
                   padding: const EdgeInsets.all(8.0),
-                  child: Text(_amount!, style: TextStyle(color: AppColors.fontHomeFilter),),
+                  child: Text(_amount, style: TextStyle(color: AppColors.fontHomeFilter),),
                 )
                 ),
               Padding(
                 padding: const EdgeInsets.only(right: 8, left: 8),
-                child: Text(_description!, style: TextStyle(color: AppColors.fontHomeProgress)),
+                child: Text(_description, style: TextStyle(color: AppColors.fontHomeProgress)),
               )
             ],
           ),

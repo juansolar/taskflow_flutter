@@ -16,7 +16,7 @@ class StatsView extends StatefulWidget {
 
 class _StatsViewState extends State<StatsView> {
 
-  final List<DailyTaskStats> days = [
+  final List<DailyTaskStats> tasks = [
     DailyTaskStats(completed: 20, pending: 12, expired: 11, day: "Mon"),
     DailyTaskStats(completed: 10, pending: 5, expired: 0, day: "Tue"),
     DailyTaskStats(completed: 3, pending: 0, expired: 7, day: "Wed"),
@@ -69,7 +69,7 @@ class _StatsViewState extends State<StatsView> {
                 ),
               ],
             ),
-            StatsWeeklySummary(tasks: days),
+            StatsWeeklySummary(tasks: tasks),
           ],
         ),
       ),

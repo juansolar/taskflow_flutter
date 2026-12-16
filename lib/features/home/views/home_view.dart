@@ -16,21 +16,23 @@ class HomeView extends StatefulWidget {
 class _HomeViewState extends State<HomeView> {
   @override
   Widget build(BuildContext context) {
-    return Container(
-        child: Padding(
-          padding: const EdgeInsets.only(top: 60, left: 16, right: 16),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              HomeHeader(),
-              Text("Let's Make \nToday Productive", style: TextStyles.primaryTitle,textAlign: TextAlign.start),
-              TaskProgress(),
-              HomeTaskFilters(),
-              HomePrioritySection()
-            ],
+    return Padding(
+      padding: const EdgeInsets.only(top: 60, left: 16, right: 16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          HomeHeader(),
+          Text(
+            "Let's Make \nToday Productive",
+            style: TextStyles.primaryTitle,
+            textAlign: TextAlign.start,
           ),
-        ),
+          TaskProgress(),
+          HomeTaskFilters(),
+          HomePrioritySection(),
+        ],
+      ),
     );
   }
 }

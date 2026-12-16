@@ -3,7 +3,7 @@ import 'package:taskflow/core/theme/app_colors.dart';
 import 'package:taskflow/core/theme/app_icons.dart';
 import 'package:taskflow/core/theme/text_styles.dart';
 import 'package:taskflow/features/tasks/models/task.dart';
-import 'package:taskflow/features/tasks/models/taskGroup.dart';
+import 'package:taskflow/features/tasks/models/task_group.dart';
 
 import 'package:intl/intl.dart';
 
@@ -14,26 +14,26 @@ class TasksList extends StatelessWidget {
     title: "Go for a jog",
     description: "Go for a jog",
     status: "Pending",
-    date: DateTime(2026, 12, 10),
+    dueDate: DateTime(2026, 12, 10),
   );
   final Task task2 = Task(
     title: "Go for a jog 2",
     description: "Go for a jog 2",
     status: "Pending",
-    date: DateTime(2026, 12, 10),
+    dueDate: DateTime(2026, 12, 10),
   );
   final Task task3 = Task(
     title: "Go for a jog 2",
     description: "Go for a jog 2",
     status: "Completed",
-    date: DateTime(2026, 12, 10),
+    dueDate: DateTime(2026, 12, 10),
   );
 
-  late final Taskgroup group1 = Taskgroup(
+  late final TaskGroup group1 = TaskGroup(
     status: 'Pending',
     tasks: [task1, task2],
   );
-  late final Taskgroup group2 = Taskgroup(
+  late final TaskGroup group2 = TaskGroup(
     status: 'All',
     tasks: [task1, task2, task3, task1, task2, task3,task1, task2, task3, task1, task2, task3],
   );
@@ -64,7 +64,7 @@ class TasksList extends StatelessWidget {
 
 class TasksGroup extends StatelessWidget {
 
-  final Taskgroup group;
+  final TaskGroup group;
 
   const TasksGroup({super.key, required this.group});
 
@@ -111,7 +111,7 @@ class TasksGroup extends StatelessWidget {
                           borderRadius: BorderRadius.circular(10),
                         ),
                         child: Text(
-                          DateFormat('hh:mm a').format(task.date),
+                          DateFormat('hh:mm a').format(task.dueDate),
                           style: TextStyles.detailText,
                         ),
                       ),

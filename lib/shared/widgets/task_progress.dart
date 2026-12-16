@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:taskflow/core/theme/app_colors.dart';
 import 'package:taskflow/core/theme/app_icons.dart';
 import 'package:taskflow/core/theme/text_styles.dart';
-import 'package:taskflow/features/home/widgets/home_visual_progress.dart';
+import 'package:taskflow/shared/widgets/visual_progress.dart';
 
 class TaskProgress extends StatefulWidget {
   const TaskProgress({super.key});

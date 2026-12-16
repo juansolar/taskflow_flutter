@@ -1,9 +1,9 @@
 import 'package:taskflow/features/tasks/models/task.dart';
 
-class Taskgroup {
+class TaskGroup {
   
   final String status;
   final List<Task> tasks;
 
-  Taskgroup({required this.status, required this.tasks});
+  TaskGroup({required this.status, required this.tasks});
 }

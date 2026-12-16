@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:taskflow/core/theme/app_colors.dart';
-import 'package:taskflow/core/theme/app_icons.dart';
 import 'package:taskflow/core/theme/text_styles.dart';
 
 class SettingsOption extends StatelessWidget {

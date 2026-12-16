@@ -60,6 +60,9 @@ class Dayly extends StatelessWidget {
   static const double maxBarHeight = 100;
 
   double calculateHeight(int value){
+
+    if(maxValue == 0) return 0;
+
     return (value/maxValue) * maxBarHeight;
   }
 

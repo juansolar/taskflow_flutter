@@ -24,7 +24,7 @@ class StatsWeeklySummary extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Padding(
-          padding: const EdgeInsets.only(top: 16, bottom: 12),
+          padding: const EdgeInsets.only(top: 16, bottom: 4),
           child: Text("Weekly Summary", style: TextStyles.sectionTitle),
         ),
         Container(
@@ -32,7 +32,7 @@ class StatsWeeklySummary extends StatelessWidget {
             top: 20,
             right: 12,
             left: 12,
-            bottom: 16,
+            bottom: 12,
           ),
 
           decoration: BoxDecoration(color: AppColors.background),

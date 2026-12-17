@@ -93,8 +93,8 @@ class TasksGroup extends StatelessWidget {
                             IconButton(
                               onPressed: () {},
                               icon: task.status == "Pending"
-                                  ? AppIcons.pending
-                                  : AppIcons.completed,
+                                  ? Icon(AppIcons.pending, size: 30,)
+                                  : Icon(AppIcons.completed),
                             ),
                             Text(task.title, style: TextStyles.bodyText),
                           ],

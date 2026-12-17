@@ -25,10 +25,10 @@ class _AppBottomNavigationBarState extends State<AppBottomNavigationBar> {
           padding: const EdgeInsets.only(left: 16, right: 16, top: 12, bottom: 12),
           child: Row(
             children: [
-              Expanded(child: OptionBar(iconOption: AppIcons.homeBar, descriptionOption: 'Home', current: true,)),
-              Expanded(child: OptionBar(iconOption: AppIcons.taskBar, descriptionOption: 'Tasks', current: false,)),
-              Expanded(child: OptionBar(iconOption: AppIcons.statisticsBar, descriptionOption: 'statistics', current: false,)),
-              Expanded(child: OptionBar(iconOption: AppIcons.settingsBar, descriptionOption: 'Settings', current: false,)),
+              Expanded(child: OptionBar(iconOption: Icon(AppIcons.homeBar), descriptionOption: 'Home', current: true,)),
+              Expanded(child: OptionBar(iconOption: Icon(AppIcons.task), descriptionOption: 'Tasks', current: false,)),
+              Expanded(child: OptionBar(iconOption: Icon(AppIcons.statisticsBar), descriptionOption: 'statistics', current: false,)),
+              Expanded(child: OptionBar(iconOption: Icon(AppIcons.settingsBar), descriptionOption: 'Settings', current: false,)),
             ],
           ),
         ),

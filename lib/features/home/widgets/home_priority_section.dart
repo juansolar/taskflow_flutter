@@ -39,7 +39,7 @@ class HomePrioritySectionDueDate extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        AppIcons.clockIcon,
+        Icon(AppIcons.clockIcon),
         SizedBox(width: 8,),
         Text("03 de diciembre - 19:10 pm",style: TextStyles.bodyText,)
       ],
@@ -115,7 +115,7 @@ class HomePrioritySectionHeader extends StatelessWidget {
           ),
           child: IconButton(
             onPressed: () {},
-            icon: AppIcons.review,
+            icon: Icon(AppIcons.review),
             iconSize: 18,
           ),
         ),

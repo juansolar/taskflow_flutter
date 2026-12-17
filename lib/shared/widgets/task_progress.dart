@@ -61,7 +61,7 @@ class _TaskProgressState extends State<TaskProgress> {
           ),
           child: Padding(
             padding: const EdgeInsets.all(8.0),
-            child: AppIcons.task,
+            child: Icon(AppIcons.task, color: Colors.white, size: 20),
           )
         ),
         SizedBox(width: 8,),

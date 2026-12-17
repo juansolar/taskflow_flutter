@@ -92,7 +92,7 @@ class _TaskScheduleFieldState extends State<TaskScheduleField> {
             onTap: _selecteDate,
             decoration: InputDecoration(
               hintText: 'Selecte date',
-              suffixIcon: AppIcons.calendar,
+              suffixIcon: Icon(AppIcons.calendar),
               border: OutlineInputBorder(
                 borderRadius: BorderRadius.circular(12),
               ),
@@ -109,7 +109,7 @@ class _TaskScheduleFieldState extends State<TaskScheduleField> {
             onTap: _selectTime,
             decoration: InputDecoration(
               hintText: 'Select time',
-              suffixIcon: AppIcons.clockIcon,
+              suffixIcon: Icon(AppIcons.clockIcon),
               border: OutlineInputBorder(
                 borderRadius: BorderRadius.circular(12),
               ),

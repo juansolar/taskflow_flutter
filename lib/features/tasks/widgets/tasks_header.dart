@@ -38,7 +38,7 @@ class SearchTask extends StatelessWidget {
   Widget build(BuildContext context) {
     return TextField(
       decoration: InputDecoration(
-        icon: AppIcons.search,
+        icon: Icon(AppIcons.search),
         hint: Text("Search Task")
       ),
     );

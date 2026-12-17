@@ -48,7 +48,7 @@ class _HomeHeaderState extends State<HomeHeader> {
           ),
           child: IconButton(
             onPressed: () {},
-            icon: AppIcons.create,
+            icon: Icon(AppIcons.create),
             color: Colors.white,
             iconSize: 24,
           ),
@@ -59,7 +59,7 @@ class _HomeHeaderState extends State<HomeHeader> {
             shape: BoxShape.circle,
             color: AppColors.background,
           ),
-          child: IconButton(onPressed: () {}, icon: AppIcons.notifications),
+          child: IconButton(onPressed: () {}, icon: Icon(AppIcons.notifications)),
         ),
       ],
     );

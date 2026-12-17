@@ -15,6 +15,22 @@ class AppTaskflow extends StatefulWidget {
 }
 
 class _AppTaskflowState extends State<AppTaskflow> {
+
+  final List<Widget> _views = [
+    HomeView(),
+    TasksView(),
+    StatsView(),
+    SettingsView(),
+  ];
+
+    int currentIndex = 0;
+
+    void ontItemTapped(int index) {
+      setState(() {
+        currentIndex = index;
+      });
+    }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -26,17 +42,12 @@ class _AppTaskflowState extends State<AppTaskflow> {
             colors: AppColors.homeBackgroundGradient,
           ),
         ),
-        child: Column(
-          children: [
-            //HomeView(),
-            //TasksView(),
-            //TaskCreate(),
-            //StatsView(),
-            SettingsView()
-            //AppBottomNavigationBar()
-          ],
+        child: IndexedStack(
+          index: currentIndex,
+          children: _views,
         ),
       ),
+      bottomNavigationBar: AppBottomNavigationBar(currentIndex: currentIndex, onTap: ontItemTapped),
     );
   }
 }
